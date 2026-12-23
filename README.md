@@ -1,4 +1,6 @@
-﻿# HeatWise
+﻿# HeatWise (Stanford Probability for AI final project)
+
+ PAI portfolio: https://pai.stanford.edu/pai1/portfolio/fRMj7EyLPsXCBKlIOuNJEclGSQK2
 
 [Launch on GitHub Pages](https://tanxye.github.io/heatwise/) · [Vercel demo](https://heatwise-city-planner.vercel.app) · [Watch the 57-second demo](media/HeatWise.mp4) · [Read the research plan](research/RESEARCH-DESIGN.md)
 
