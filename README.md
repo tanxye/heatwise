@@ -1,4 +1,4 @@
-﻿# HeatWise (Stanford Probability for AI final project)
+﻿# HeatWise (Stanford University Probability for AI final project)
 
  PAI portfolio: https://pai.stanford.edu/pai1/portfolio/fRMj7EyLPsXCBKlIOuNJEclGSQK2
 
