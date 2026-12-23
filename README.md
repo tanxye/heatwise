@@ -2,6 +2,8 @@
 
  PAI portfolio: https://pai.stanford.edu/pai1/portfolio/fRMj7EyLPsXCBKlIOuNJEclGSQK2
 
+ PAI certificate: https://pai.stanford.edu/pai1/certificate/36cprc
+
 [Launch on GitHub Pages](https://tanxye.github.io/heatwise/) · [Vercel demo](https://heatwise-city-planner.vercel.app) · [Watch the 57-second demo](media/HeatWise.mp4) · [Read the research plan](research/RESEARCH-DESIGN.md)
 
 **Has locally extreme heat become more likely?** Using NASA POWER data, I found that the modelled chance rose in **10 of 12 selected cities** from 1991 to 2020.
