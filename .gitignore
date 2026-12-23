@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.vercel/
+.env*
+*.log
+__pycache__/
+research/.mplcache/
+research/raw/
+research/daily.csv
+.DS_Store

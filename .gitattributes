@@ -1,0 +1,3 @@
+/research/*.py -text
+/research/*.md -text
+/research/*.json -text

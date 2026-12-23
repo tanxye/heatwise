@@ -1,0 +1,57 @@
+﻿.hw{max-width:960px;margin:auto;padding:20px;font:17px/1.55 system-ui,sans-serif;color:#133e3a;background:#f7f6ef}
+.hw *{box-sizing:border-box}
+.hw header{position:relative;isolation:isolate;overflow:hidden;background:#103f3b;color:white;padding:36px;border-radius:20px;font-size:20px}
+.hw header b{font-size:16px;letter-spacing:2px;color:#ffe0aa}
+.hw .sun{position:absolute;right:5%;top:18%;width:170px;height:170px;border-radius:100%;background:linear-gradient(#ffd681,#fa7532);box-shadow:0 0 0 24px #ffffff12,0 0 0 48px #ffffff0c;z-index:-1}
+.hw h1{font-size:clamp(40px,8vw,80px);line-height:1.15;letter-spacing:-2px;margin:10px 0 22px}
+.hw h2{font-size:30px;line-height:1.2}
+.hw h3{margin:16px 0 8px}
+.hw nav,.hw .pair,.hw .dates{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.hw nav{grid-template-columns:repeat(4,1fr);margin:20px 0;gap:6px}
+.hw button,.hw select{font:inherit;color:inherit;background:white;border:1px solid #859c95;border-radius:10px;padding:10px;cursor:pointer}
+.hw nav button[aria-pressed=true]{background:#10564e;color:white}
+.hw select{display:block;width:100%;margin:4px 0 12px}
+.hw article{background:white;border:1px solid #d5ded8;border-radius:16px;padding:22px;min-width:0;margin:8px 0}
+.hw article h3{margin-top:0}
+.hw .dates{grid-template-columns:2fr 1fr}
+.hw .big{display:block;font-size:38px;color:#a13a08;letter-spacing:-1px}
+.hw .note{background:#dceee6;border-left:5px solid #10665a;padding:16px;font-weight:600}
+.hw .row{display:grid;width:100%;grid-template-columns:35% 1fr 100px;align-items:center;text-align:right;margin-bottom:4px;font-variant-numeric:tabular-nums}
+.hw .row span:first-child{text-align:left}
+.hw .row[aria-pressed=true],.hw button:hover{background:#dceee6}
+.hw .track{position:relative;height:13px;background:#eee}
+.hw i{position:absolute;height:100%}
+.hw a,.hw summary{color:#005e55;text-decoration:underline;cursor:pointer}
+.hw table{width:100%;text-align:left;font-size:16px}
+.hw footer{margin-top:30px;border-top:1px solid #97aea6;padding:18px 0}
+.hw :focus-visible{outline:3px solid #974000;outline-offset:2px}
+@media(max-width:850px){.hw .sun{opacity:.12}.hw nav{grid-template-columns:1fr 1fr}}
+@media(max-width:650px){.hw{padding:10px}.hw .pair{grid-template-columns:1fr}.hw article,.hw header{padding:14px}.hw button{padding:8px;font-size:16px}.hw .big{font-size:32px}}
+.hw .intro{max-width:520px}
+.hw .intro strong{color:#ffcf95}
+.hw .metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:8px;margin:10px 0 16px}
+.hw .metrics div{background:#f7f6ef;border-radius:10px;padding:10px;font-size:16px}
+.hw .metrics strong{font-size:29px}
+.hw .metrics div:last-child strong,.hw .obs{color:#00685b}
+.hw .fit{color:#a13a08}
+.hw figure{margin:20px 0;padding-top:16px;border-top:1px solid #cedcd8}
+.hw figcaption{font-weight:700}
+.hw .plot{margin:24px 22px 10px 50px;position:relative;height:228px;border-left:1px solid #859c95}
+.hw .plot span{position:absolute;left:0;width:100%;border-top:1px solid #ccd9d5;line-height:0;text-indent:-46px;font-size:16px}
+.hw .plot svg{position:absolute;width:100%;height:100%;overflow:visible}
+.hw .plot b{position:absolute;width:9px;height:9px;border-radius:50%;background:#00685b;border:1px solid white;transform:translate(-50%,-50%)}
+.hw .axis{display:flex;justify-content:space-between;margin:0 4px 0 34px;font-size:16px}
+.hw .caption{text-align:center;margin-left:30px}
+.hw td,.hw th{padding:5px 0;border-bottom:1px solid #dceee6}
+@media(max-width:900px){.hw .sun{opacity:.1}}
+.hw input[type=range]{display:block;width:100%;min-height:40px;accent-color:#10665a}
+@media(min-width:901px){.hw nav{grid-template-columns:repeat(5,1fr)}}
+@media(max-width:900px){.hw nav button:last-child{grid-column:1/-1}}
+.hw .tripDates{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(165px,100%),1fr));gap:12px;margin-bottom:16px}
+.hw input[type=date]{font:inherit;display:block;width:100%;min-width:0;box-sizing:border-box;padding:8px;background:white;color:inherit;border:1px solid #859c95;border-radius:9px}
+.hw input[type=checkbox]{width:20px;height:20px;vertical-align:middle;accent-color:#10665a}
+.hw .note p{font-weight:400}
+.hw .note h3{margin-top:0}
+.hw [role=alert]{color:#982e00}
+.hw .tripDates label{min-width:0}
+.hw table{overflow-wrap:anywhere}

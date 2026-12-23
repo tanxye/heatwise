@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-21T10:08:20.221830+00:00",
+  "hashes": {
+    "RESEARCH-DESIGN.md": "8e00679589ddd5d8f9c5e84562dac95468088091de1d134e74356c139603826a",
+    "download_training.py": "aca815921eb1b11a2aaf88331d63067843b3586cb5206185e3d17431af0ec410",
+    "heat.py": "708985bdba8d6212c4cf00faac29edc712032fc25ec95d517c3f1ce16f24f7e2",
+    "train.py": "72647f231a0c4d0117e19b1ce434cba628c2a53dbda9aae4885f48af74195fd6",
+    "models.json": "68008302a4be61d545f61ffa0a53f3b08082054b5501a7979a6828ebec39cd81",
+    "evaluate.py": "f19fd60e023b4beb4f700e562fe700df685180bd7a7b969a1f392bc99e379067",
+    "protocol.md": "fdaf6f02d5ad2af4b6422bd0d0c4c8f2af1436a21dde12bcbfeee70935324a95",
+    "daily.csv": "6cda9642c3b9b5dff31defec94f00d13c76ad96f64d70cb2225bffbcffd8e217"
+  }
+}
